@@ -47,3 +47,6 @@ Thank you for walking alongside our magical warriors.
 彼女たちは心を癒し、笑顔を守るために戦う存在です。
 作品を公開する際は、原作プロジェクトのクレジットをお願いします。
 マジカルソルジャーたちと共に歩んでくださり、ありがとう。
+<p align="center">
+  <img src="assets/main.png" alt="Magical Soldiers" width="1000">
+</p>
